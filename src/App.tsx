@@ -1,37 +1,30 @@
-import React, { useState, useEffect } from 'react';
-import Header from './components/Header';
-import Hero from './components/Hero';
-import Terminal from './components/Terminal';
-import Projects from './components/Projects';
+import React from 'react';
+import { Helmet, HelmetProvider } from 'react-helmet-async';
+import Header from './components/layout/Header';
+import Footer from './components/layout/Footer';
+import Home from './pages/Home';
+import CustomCursor from './components/ui/CustomCursor';
+import './lib/i18n';
 
 const App: React.FC = () => {
-  const [darkMode, setDarkMode] = useState<boolean>(() => {
-    return localStorage.getItem('theme') === 'dark' || 
-    (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches);
-  });
-
-  useEffect(() => {
-    if (darkMode) {
-      document.documentElement.classList.add('dark');
-      localStorage.setItem('theme', 'dark');
-    } else {
-      document.documentElement.classList.remove('dark');
-      localStorage.setItem('theme', 'light');
-    }
-  }, [darkMode]);
-
   return (
-    <div className="min-h-screen bg-slate-50 dark:bg-slate-900 transition-colors duration-300">
-      <Header darkMode={darkMode} toggleTheme={() => setDarkMode(!darkMode)} />
-      <main>
-        <Hero />
-        <Terminal />
-        <Projects />
-      </main>
-      <footer className="py-20 text-center text-slate-500 font-mono text-sm">
-        &copy; 2026 // CAIO V. // BUILT_WITH_TYPESCRIPT
-      </footer>
-    </div>
+    <HelmetProvider>
+      <div className="min-h-screen bg-slate-50 dark:bg-slate-950 transition-colors duration-300 selection:bg-indigo-500/30">
+        <CustomCursor />
+        <Helmet>
+          <title>Caio Venancio | Fullstack Developer</title>
+          <meta name="description" content="Portfólio de Caio Venancio - Desenvolvedor Fullstack especializado em PHP (Laravel), Node.js, TypeScript, MySQL e Docker." />
+        </Helmet>
+
+        <Header />
+
+        <main>
+          <Home />
+        </main>
+
+        <Footer />
+      </div>
+    </HelmetProvider>
   );
 };
 

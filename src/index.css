@@ -1,14 +1,14 @@
 @import "tailwindcss";
 
-/* O Tailwind v4 carrega as variáveis do tema automaticamente. */
-/* Apenas garantimos a transição suave aqui: */
+/* Configuração de Dark Mode para Tailwind v4 (via class selector) */
+@custom-variant dark (&:where(.dark, .dark *));
 
+/* Apenas garantimos a transição suave aqui: */
 @layer base {
   body {
     @apply transition-colors duration-300 ease-in-out bg-slate-50 text-slate-900;
   }
 
-  /* Forçar cores quando a classe 'dark' estiver no HTML */
   :root.dark body {
     @apply bg-slate-900 text-slate-100;
   }
