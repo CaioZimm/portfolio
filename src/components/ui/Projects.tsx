@@ -58,7 +58,8 @@ const projectsData: ProjectDetail[] = [
       en: "The core engineering challenge involved structuring cross-package communication across the Monorepo and maintaining clean container isolation without build bottlenecks. Key technical highlights include a strict layered architecture (Controller, Service, Repository) that decouples core domain logic from transport layers, alongside caching strategies to bypass third-party API rate limits."
     },
     tags: ["Node.js", "TypeScript", "React", "Monorepo", "Docker", "JWT", "Clean Architecture", "REST API", "Caching"],
-    link: "https://github.com/CaioZimm/MONOREPO-CRYPTO"
+    link: "https://github.com/CaioZimm/MONOREPO-CRYPTO",
+    deploy: "https://crypto-platformm.vercel.app"
   },
   {
     title: "Projeto Amoreco",
