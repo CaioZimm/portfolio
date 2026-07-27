@@ -26,8 +26,8 @@ const timelineData = [
     role: { pt: 'Graduação em Análise e Des. de Sistemas', en: 'Degree in Systems Analysis and Development' },
     company: { pt: 'FEMA & ETEC', en: 'FEMA & ETEC' },
     description: {
-      pt: 'Cursando CST em Análise e Desenvolvimento de Sistemas na FEMA (previsão 2026), com formação técnica prévia em Desenvolvimento de Sistemas pela ETEC de São Paulo (2021-2023).',
-      en: 'Currently pursuing a degree in Systems Analysis and Development at FEMA (expected 2026), with prior technical certification in Systems Development from ETEC São Paulo (2021-2023).'
+      pt: 'Cursando em Análise e Desenvolvimento de Sistemas na FEMA, com formação técnica prévia em Informática para Internet pela ETEC de Assis - SP (2021-2023).',
+      en: 'Currently pursuing a degree in Systems Analysis and Development at FEMA (expected 2026), with prior technical certification in Internet Informatics from ETEC Assis - SP (2021-2023).'
     }
   },
   {
@@ -68,7 +68,7 @@ const About: React.FC = () => {
                 {t('about.p1a')} <strong className="text-slate-900 dark:text-white font-semibold">Caio Claudino Venancio</strong>{t('about.p1b')}
               </p>
               <p>
-                {t('about.p2a')} <strong className="text-indigo-600 dark:text-indigo-400 font-semibold">PHP (Laravel)</strong>, <strong className="text-indigo-600 dark:text-indigo-400 font-semibold">Node.js (Express)</strong> {t('hero.and')} <strong className="text-slate-900 dark:text-white font-semibold">MySQL</strong>{t('about.p2b')} <strong className="text-slate-900 dark:text-white font-semibold">Docker</strong>.
+                {t('about.p2a')} <strong className="text-indigo-600 dark:text-indigo-400 font-semibold">PHP (Laravel)</strong>, <strong className="text-indigo-600 dark:text-indigo-400 font-semibold">Node.js</strong> {t('hero.and')} <strong className="text-slate-900 dark:text-white font-semibold">MySQL</strong>{t('about.p2b')} <strong className="text-slate-900 dark:text-white font-semibold">Docker</strong>.
               </p>
               <p>
                 {t('about.p3a')} <strong className="text-slate-900 dark:text-white font-semibold">{t('about.p3b')}</strong>{t('about.p3c')}

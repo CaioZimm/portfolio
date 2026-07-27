@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowRight, Code2, Coins, Heart, Server, X, CheckCircle2, Globe, Sparkles } from 'lucide-react';
+import { ArrowRight, Code2, Coins, Heart, Notebook, Server, X, CheckCircle2, Globe, Sparkles } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { cn } from '../../lib/utils';
 
@@ -21,7 +21,7 @@ interface ProjectDetail {
 
 const projectsData: ProjectDetail[] = [
   {
-    title: "MONOREPO CRYPTO",
+    title: "CRYPTO PLATFORM",
     badge: "1º",
     icon: Coins,
     colorClass: "from-emerald-500/10 via-teal-500/10 to-cyan-500/10 border-emerald-500/30",
@@ -54,16 +54,57 @@ const projectsData: ProjectDetail[] = [
       ]
     },
     challenges: {
-      pt: "O maior desafio de engenharia foi modelar a comunicação entre pacotes no Monorepo e garantir isolamento de contêineres sem gargalos de build. Como diferencial técnico, destaco a arquitetura estritamente dividida em camadas (Controller, Service, Repository), isolando a regra de negócio do transporte web e aplicando estratégias de cache para evitar sobrecarga de rate limits das APIs de criptomoedas.",
+      pt: "O maior desafio de engenharia foi modelar a comunicação entre pacotes no Monorepo e garantir isolamento de contêineres sem dificuldades de build. Como diferencial técnico, destaco a arquitetura estritamente dividida em camadas (Controller, Service, Repository), isolando a regra de negócio do transporte web e aplicando estratégias de cache para evitar sobrecarga de rate limits das APIs de criptomoedas.",
       en: "The core engineering challenge involved structuring cross-package communication across the Monorepo and maintaining clean container isolation without build bottlenecks. Key technical highlights include a strict layered architecture (Controller, Service, Repository) that decouples core domain logic from transport layers, alongside caching strategies to bypass third-party API rate limits."
     },
-    tags: ["Node.js", "TypeScript", "React", "Monorepo", "Docker", "JWT", "Clean Architecture", "REST API", "Caching"],
+    tags: ["Node.js", "TypeScript", "React", "Docker", "JWT", "Tailwind CSS", "Clean Architecture", "REST API", "Redis Cache"],
     link: "https://github.com/CaioZimm/MONOREPO-CRYPTO",
     deploy: "https://crypto-platformm.vercel.app"
   },
   {
-    title: "Projeto Amoreco",
+    title: "NOTELY",
     badge: "2º",
+    icon: Notebook,
+    colorClass: "from-orange-500/10 via-blue-500/10 to-amber-500/10 border-orange-500/30",
+    tagline: {
+      pt: "Plataforma Full Stack reativa para gestão pessoal de ideias, tarefas e anotações.",
+      en: "Reactive Full Stack platform for personal management of ideas, tasks, and notes."
+    },
+    shortDesc: {
+      pt: "Um sistema web completo e responsivo para gerenciamento de anotações, construído com o ecossistema TALL (Tailwind, Alpine, Laravel, Livewire). A aplicação oferece uma interface fluida tipo SPA, com suporte a dark mode nativo, lixeira para recuperação e uploads dinâmicos de imagens de perfil.",
+      en: "A complete and responsive web system for note management, built with the TALL stack (Tailwind, Alpine, Laravel, Livewire). The application provides a fluid SPA-like interface, native Dark Mode support, a trash/recovery system and dynamic profile image uploads."
+    },
+    problem: {
+      pt: "Aplicações tradicionais de anotações muitas vezes sofrem com excesso de reloads na página ou interfaces confusas. O projeto soluciona isso unindo a robustez do Laravel no back-end com a reatividade instantânea do Livewire e Alpine.js no frontend, entregando uma experiência de usuário agradável e sem interrupções.",
+      en: "Traditional note-taking applications often suffer from excessive page reloads or cluttered interfaces. This project solves this by merging the robustness of a Laravel back-end with the instant reactivity of Livewire and Alpine.js on the frontend, delivering a premium, seamless User Experience (UX)."
+    },
+    features: {
+      pt: [
+        "Interface reativa sem recarregamento de página (Livewire + Alpine.js)",
+        "Sistema de autenticação completo com recuperação de senha por código (Email)",
+        "Gestão de Perfil (Upload de Avatar e fuso horário inteligente)",
+        "Organização avançada (Favoritar anotações e sistema de Tags)",
+        "Design System responsivo com dark mode dinâmico e Toasters de notificação"
+      ],
+      en: [
+        "Reactive interface without page reloads (Livewire + Alpine.js)",
+        "Complete authentication system with email-based password recovery",
+        "Profile Management (Avatar Upload/Crop and smart timezone handling)",
+        "Advanced organization (Favorite notes, Tag system, and temporary Trash)",
+        "Responsive Design System with dynamic Dark Mode and Toaster notifications"
+      ]
+    },
+    challenges: {
+      pt: "O principal desafio técnico foi orquestrar os estados globais do frontend de forma fluida após as requisições assíncronas do Livewire, garantindo que o ciclo de vida dos componentes e a injeção de classes Tailwind funcionassem de forma idêntica em telas móveis e websites.",
+      en: "The main technical challenge was smoothly orchestrating global frontend states following asynchronous Livewire requests, ensuring the component lifecycle and Tailwind class injection behaved consistently on both mobile and desktop devices."
+    },
+    tags: ["PHP", "Laravel", "Livewire", "Alpine.js", "Tailwind CSS", "MySQL", "Docker"],
+    link: "https://github.com/CaioZimm/APP-NOTES",
+    deploy: "https://notelyy.up.railway.app"
+  },
+  {
+    title: "Projeto Amoreco",
+    badge: "3º",
     icon: Heart,
     colorClass: "from-pink-500/10 via-rose-500/10 to-purple-500/10 border-pink-500/30",
     tagline: {
@@ -95,16 +136,16 @@ const projectsData: ProjectDetail[] = [
       ]
     },
     challenges: {
-      pt: "O desafio central girou em torno do upload eficiente e streaming de arquivos multimídia (áudio e imagens) para garantir tempo de abertura próximo de zero em redes móveis 4G. Além disso, a arquitetura do backend foi otimizada para gerar e processar QR Codes dinâmicos com alta concorrência e segurança de rotas.",
-      en: "The core challenge involved optimizing and streaming multi-format media files (audio and images) to ensure near-zero loading times on 4G mobile networks. Additionally, the backend architecture was tuned to generate and serve dynamic QR Codes under concurrent loads with secure routing."
+      pt: "O desafio central girou em torno do upload eficiente e streaming de arquivos multimídia (áudio e imagens) para garantir tempo de abertura em qualquer rede. Além disso, a arquitetura do back-end foi otimizada para gerar e processar QR Codes dinâmicos com alta concorrência e segurança de rotas.",
+      en: "The core challenge involved optimizing and streaming multi-format media files (audio and images) to ensure near-zero loading times in any networks. Additionally, the back-end architecture was tuned to generate and serve dynamic QR Codes under concurrent loads with secure routing."
     },
-    tags: ["Node.js", "React", "TypeScript", "QR Code Engine", "Media Storage", "Tailwind CSS", "REST API"],
+    tags: ["PHP", "Laravel", "Filament", "MySQL", "QR Code Engine", "Media Storage", "Tailwind CSS", "REST API"],
     link: "https://github.com/CaioZimm/Projeto-Amoreco",
     deploy: "https://projeto-amoreco.onrender.com/admin"
   },
   {
-    title: "Backend Cripta Mundo",
-    badge: "3º",
+    title: "Back-end Cripta Mundo",
+    badge: "4º",
     icon: Server,
     colorClass: "from-indigo-500/10 via-blue-500/10 to-amber-500/10 border-indigo-500/30",
     tagline: {
@@ -112,23 +153,23 @@ const projectsData: ProjectDetail[] = [
       en: "Secure and strictly layered RESTful API for high-scale content and blogging platforms."
     },
     shortDesc: {
-      pt: "Motor backend desenvolvido com foco em segurança, desacoplamento e escalabilidade para gerenciamento editorial. Implementa autenticação robusta, controle granular de usuários, CRUD complexo de postagens com categorização e sistema de comentários com validações estritas.",
-      en: "Core backend engine engineered for security, decoupling, and scalability across blogging and editorial systems. Features robust authentication, granular user management, complex post CRUD operations with categorizations, and strict validation criteria."
+      pt: "Motor back-end desenvolvido com foco em segurança, desacoplamento e escalabilidade para gerenciamento editorial. Implementa autenticação robusta, controle granular de usuários, CRUD complexo de postagens com categorização e sistema de comentários com validações estritas.",
+      en: "Core back-end engine engineered for security, decoupling, and scalability across blogging and editorial systems. Features robust authentication, granular user management, complex post CRUD operations with categorizations, and strict validation criteria."
     },
     problem: {
-      pt: "Plataformas de publicação frequentemente sofrem com vulnerabilidades de injeção, falhas de autorização entre autores/leitores e código espaguete na manipulação de relacionamentos relacionais complexos. O projeto elimina esses gargalos aplicando princípios de Clean Code.",
-      en: "Content platforms frequently suffer from data injection vulnerabilities, authorization flaws across roles, and tightly coupled spaghetti code when handling relational entities. This project eliminates these bottlenecks by enforcing strict Clean Code practices."
+      pt: "Plataformas de publicação frequentemente sofrem com vulnerabilidades de injeção, falhas de autorização entre autores/leitores e código espaguete na manipulação de relacionamentos relacionais complexos. O projeto elimina essas dificuldades aplicando princípios de Clean Code.",
+      en: "Content platforms frequently suffer from data injection vulnerabilities, authorization flaws across roles, and tightly coupled spaghetti code when handling relational entities. This project eliminates these difficulties by enforcing strict Clean Code practices."
     },
     features: {
       pt: [
-        "Autenticação e criptografia de senhas com hashing seguro e JWT",
+        "Autenticação e criptografia de senhas com hashing seguro",
         "Controle de permissões baseado em papéis (Administrador e Autor)",
-        "Gerenciamento estruturado de postagens com categorização e tags",
+        "Gerenciamento estruturado de postagens com categorização",
         "Pipeline de moderação e CRUD completo para sistema de comentários",
         "Tratamento centralizado de erros e validações estritas em middlewares"
       ],
       en: [
-        "Secure password hashing and authentication pipelines with JWT",
+        "Secure password hashing and authentication pipelines",
         "Role-based permission controls separating Administrators and Authors",
         "Structured post lifecycle management with hierarchical categories",
         "Full CRUD and moderation workflows for comment systems",
@@ -139,7 +180,7 @@ const projectsData: ProjectDetail[] = [
       pt: "O destaque de engenharia é a estrita estruturação em camadas (Routes, Controllers, Services e Repositories) combinada a validações independentes. Isso garante que as regras de negócio sejam testáveis unitariamente e que o banco de dados possa ser evoluído sem impactar a lógica central do sistema.",
       en: "The engineering highlight is the clean separation into distinct architectural layers (Routes, Controllers, Services, and Repositories) alongside isolated middlewares. This guarantees standalone testability for business entities and allows database layer refactoring without touching core domain rules."
     },
-    tags: ["Node.js", "REST API", "Security / JWT", "Relational DB", "Clean Architecture", "Data Validation"],
+    tags: ["PHP", "Laravel", "REST API", "Security / Sanctum", "Relational DB", "Clean Architecture", "Data Validation"],
     link: "https://github.com/CaioZimm/BACKEND-CRIPTA-MUNDO"
   }
 ];

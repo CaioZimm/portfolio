@@ -10,7 +10,8 @@ const resources = {
         robust: "robust, high-impact systems",
         desc1: "Full Stack Developer focused on building high-performance systems. Specialist in the ",
         and: "and ",
-        db: " database modeling (",
+        db: " ecosystems, database modeling (",
+        dbTypes: "Relational and Non-Relational",
         infra: ") and standardized infrastructure with ",
         explore: "Explore Projects",
         github: "View GitHub"
@@ -28,11 +29,13 @@ const resources = {
       },
       footer: {
         talk: "Let's talk?",
-        desc: "Always open to new opportunities, collaborations on open-source projects, or just to chat about technology."
+        desc: "Always open to new opportunities, collaborations on open-source projects, or just to chat about technology.",
+        quote: "\"Jesus is the way, the truth, and the life.\"",
+        verse: "John 14:6"
       },
       projects: {
         section: "Featured Projects",
-        desc: "Case studies focused on clean architecture, backend scalability, complex problem solving, and user experience excellence.",
+        desc: "Case studies focused on clean architecture, back-end scalability, complex problem solving, and user experience excellence.",
         btnCase: "Technical Case Study",
         btnCode: "Source Code",
         btnDeploy: "Deploy",
@@ -52,9 +55,10 @@ const resources = {
       hero: {
         dev: "Desenvolvendo sistemas ",
         robust: "robustos e de alto impacto",
-        desc1: "Desenvolvedor Full Stack focado na construção de sistemas de alta performance. Especialista no ecossistema ",
+        desc1: "Desenvolvedor Full Stack focado na construção de sistemas de alta performance. Especialista em ecossistema ",
         and: "e ",
-        db: " modelagem de bancos de dados (",
+        db: ", modelagem de bancos de dados (",
+        dbTypes: "Relacionais e Não Relacionais",
         infra: ") e infraestrutura padronizada com ",
         explore: "Explorar Projetos",
         github: "Ver GitHub"
@@ -72,11 +76,13 @@ const resources = {
       },
       footer: {
         talk: "Vamos conversar?",
-        desc: "Sempre aberto a novas oportunidades, colaborações em projetos open-source ou apenas para trocar uma ideia sobre tecnologia."
+        desc: "Sempre aberto a novas oportunidades, colaborações em projetos open-source ou apenas para trocar uma ideia sobre tecnologia.",
+        quote: "\"Jesus é o caminho, a verdade e a vida\"",
+        verse: "João 14:6"
       },
       projects: {
         section: "Projetos em Destaque",
-        desc: "Casos de estudo focados em arquitetura limpa, escalabilidade de backend, resolução de problemas e excelência em experiência do usuário.",
+        desc: "Casos de estudo focados em arquitetura limpa, escalabilidade de back-end, resolução de problemas e excelência em experiência do usuário.",
         btnCase: "Case Técnico Completo",
         btnCode: "Código Fonte",
         btnDeploy: "Deploy",
@@ -100,7 +106,7 @@ i18n
     resources,
     fallbackLng: 'pt',
     interpolation: {
-      escapeValue: false 
+      escapeValue: false
     }
   });
 

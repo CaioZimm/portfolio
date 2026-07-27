@@ -49,10 +49,10 @@ const Hero: React.FC = () => {
             className="mt-6 text-lg md:text-xl text-slate-600 dark:text-slate-400 max-w-2xl mx-auto lg:mx-0 leading-relaxed"
           >
             {t('hero.desc1')}
-            <strong className="text-indigo-600 dark:text-indigo-400 font-semibold">PHP (Laravel)</strong> {t('hero.and')} 
-            <strong className="text-indigo-600 dark:text-indigo-400 font-semibold">Node.js (Express)</strong>, 
+            <strong className="text-indigo-600 dark:text-indigo-400 font-semibold">PHP (Laravel)</strong> {t('hero.and')}
+            <strong className="text-indigo-600 dark:text-indigo-400 font-semibold">Node.js</strong>
             {t('hero.db')}
-            <strong className="text-slate-800 dark:text-slate-200 font-semibold">MySQL</strong>
+            <strong className="text-slate-800 dark:text-slate-200 font-semibold">{t('hero.dbTypes')}</strong>
             {t('hero.infra')}
             <strong className="text-slate-800 dark:text-slate-200 font-semibold">Docker</strong>.
           </motion.p>
