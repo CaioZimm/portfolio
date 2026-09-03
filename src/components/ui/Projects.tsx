@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
+import { ArrowRight, Code2, Coins, Heart, Notebook, Server, X, CheckCircle2, Globe, Award } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ArrowRight, Code2, Coins, Heart, Notebook, Server, X, CheckCircle2, Globe, Sparkles } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { cn } from '../../lib/utils';
 
@@ -62,8 +62,47 @@ const projectsData: ProjectDetail[] = [
     deploy: "https://crypto-platformm.vercel.app"
   },
   {
-    title: "NOTELY",
+    title: "GEOQUEST",
     badge: "2º",
+    icon: Globe, // Map ou Globe
+    colorClass: "from-emerald-500/10 via-green-500/10 to-teal-500/10 border-emerald-500/30",
+    tagline: {
+      pt: "Jogo diário focado em geografia e impulsionado por Inteligência Artificial.",
+      en: "A daily geography game powered by Artificial Intelligence."
+    },
+    shortDesc: {
+      pt: "Uma plataforma Full Stack que transforma o aprendizado de geografia em um hábito diário. O GeoQuest oferece um desafio global diário, modo infinito gerado por IA, autenticação de usuários, acompanhamento de estatísticas e um ranking global competitivo.",
+      en: "A Full Stack platform that turns geography learning into a daily habit. GeoQuest features a global daily challenge, an AI-generated infinite mode, user authentication, stats tracking, and a competitive global leaderboard."
+    },
+    problem: {
+      pt: "Jogos educacionais tradicionais costumam ter conteúdo estático e esgotável, limitando a retenção de usuários. O GeoQuest soluciona isso utilizando um backend em Python que integra IA generativa para criar um 'Modo Infinito' dinâmico, além de um desafio diário sincronizado globalmente para criar senso de comunidade.",
+      en: "Traditional educational games often have static, exhaustible content, limiting user retention. GeoQuest solves this by using a Python backend that integrates generative AI to create a dynamic 'Infinite Mode', alongside a globally synchronized daily challenge to build community engagement."
+    },
+    features: {
+      pt: [
+        "Desafio Diário sincronizado e Modo Infinito gerado por IA",
+        "Sistema de autenticação completo (NextAuth + Google OAuth + JWT)",
+        "Painel de Líderes e estatísticas de jogadores em tempo real",
+        "Dashboard Administrativo e banco de dados relacional"
+      ],
+      en: [
+        "Synchronized Daily Challenge and AI-generated Infinite Mode",
+        "Complete authentication system (NextAuth + Google OAuth + JWT)",
+        "Global Leaderboards and real-time player statistics",
+        "Administrative Dashboard and relational database"
+      ]
+    },
+    challenges: {
+      pt: "O maior desafio arquitetônico foi orquestrar a comunicação segura entre o frontend em Next.js e o backend em FastAPI, gerenciando rotinas de sincronização de usuários via OAuth e otimizando pools de conexão com o banco de dados PostgreSQL em um ambiente serverless.",
+      en: "The major architectural challenge was orchestrating secure communication between the Next.js frontend and the FastAPI backend, managing user sync routines via OAuth, and optimizing PostgreSQL database connection pools in a serverless environment."
+    },
+    tags: ["Next.js", "FastAPI", "PostgreSQL", "Tailwind CSS", "Gemini AI"],
+    link: "https://github.com/CaioZimm/GeoQuest",
+    deploy: "https://geoquestt.vercel.app"
+  },
+  {
+    title: "NOTELY",
+    badge: "3º",
     icon: Notebook,
     colorClass: "from-orange-500/10 via-blue-500/10 to-amber-500/10 border-orange-500/30",
     tagline: {
@@ -98,13 +137,13 @@ const projectsData: ProjectDetail[] = [
       pt: "O principal desafio técnico foi orquestrar os estados globais do frontend de forma fluida após as requisições assíncronas do Livewire, garantindo que o ciclo de vida dos componentes e a injeção de classes Tailwind funcionassem de forma idêntica em telas móveis e websites.",
       en: "The main technical challenge was smoothly orchestrating global frontend states following asynchronous Livewire requests, ensuring the component lifecycle and Tailwind class injection behaved consistently on both mobile and desktop devices."
     },
-    tags: ["PHP", "Laravel", "Livewire", "Alpine.js", "Tailwind CSS", "MySQL", "Docker"],
+    tags: ["PHP", "Laravel", "Livewire", "Alpine.js", "Tailwind CSS", "PostgreSQL", "Docker"],
     link: "https://github.com/CaioZimm/APP-NOTES",
-    deploy: "https://notelyy.up.railway.app"
+    deploy: "https://notely-app-zqhq.onrender.com"
   },
   {
     title: "Projeto Amoreco",
-    badge: "3º",
+    badge: "4º",
     icon: Heart,
     colorClass: "from-pink-500/10 via-rose-500/10 to-purple-500/10 border-pink-500/30",
     tagline: {
@@ -145,7 +184,7 @@ const projectsData: ProjectDetail[] = [
   },
   {
     title: "Back-end Cripta Mundo",
-    badge: "4º",
+    badge: "5º",
     icon: Server,
     colorClass: "from-indigo-500/10 via-blue-500/10 to-amber-500/10 border-indigo-500/30",
     tagline: {
@@ -244,7 +283,7 @@ const Projects: React.FC = () => {
                     <div className="flex flex-wrap items-center gap-3">
                       {project.badge && (
                         <span className="px-3 py-1 bg-indigo-500/10 dark:bg-indigo-500/20 border border-indigo-500/30 text-indigo-600 dark:text-indigo-300 text-xs font-mono font-bold rounded-full flex items-center gap-1.5">
-                          <Sparkles size={13} />
+                          <Award size={13} />
                           {project.badge}
                         </span>
                       )}

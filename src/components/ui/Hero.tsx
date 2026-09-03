@@ -1,8 +1,8 @@
 import React from 'react';
-import { motion } from 'framer-motion';
 import { ArrowRight, Code2 } from 'lucide-react';
-import { cn } from '../../lib/utils';
 import { useTranslation } from 'react-i18next';
+import { motion } from 'framer-motion';
+import { cn } from '../../lib/utils';
 
 const Hero: React.FC = () => {
   const { t } = useTranslation();

@@ -1,6 +1,6 @@
 import React from 'react';
-import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
+import { motion } from 'framer-motion';
 
 const timelineData = [
   {
@@ -48,9 +48,9 @@ const About: React.FC = () => {
   return (
     <section className="py-24 px-6 relative" id="about">
       <div className="max-w-7xl mx-auto flex flex-col lg:flex-row gap-16">
-        
+
         <div className="lg:w-1/2">
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-100px" }}
@@ -62,7 +62,7 @@ const About: React.FC = () => {
             <h2 className="text-4xl md:text-5xl font-bold text-slate-900 dark:text-white mb-8">
               {t('about.subtitle')}
             </h2>
-            
+
             <div className="space-y-6 text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
               <p>
                 {t('about.p1a')} <strong className="text-slate-900 dark:text-white font-semibold">Caio Claudino Venancio</strong>{t('about.p1b')}
@@ -80,7 +80,7 @@ const About: React.FC = () => {
         <div className="lg:w-1/2">
           <div className="relative border-l border-slate-200 dark:border-slate-800 pl-8 space-y-12">
             {timelineData.map((item, idx) => (
-              <motion.div 
+              <motion.div
                 key={item.year.pt}
                 initial={{ opacity: 0, x: 20 }}
                 whileInView={{ opacity: 1, x: 0 }}

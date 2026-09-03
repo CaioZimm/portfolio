@@ -1,7 +1,7 @@
 import React from 'react';
-import { Moon, Sun } from 'lucide-react';
 import { useTheme } from '../../hooks/useTheme';
 import { useTranslation } from 'react-i18next';
+import { Moon, Sun } from 'lucide-react';
 import { cn } from '../../lib/utils';
 
 const Header: React.FC = () => {
